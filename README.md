@@ -1,7 +1,8 @@
 > [!WARNING]  
 > **This repo is obsolete.**
 >
-> Instead, use the new EGL-supporting base image https://github.com/kostrykin/base-glibc-debian-bash-egl to build LibCarna BioContainers.
+> Instead, use the new EGL-supporting base image https://github.com/kostrykin/base-glibc-debian-bash-egl to build LibCarna BioContainers,
+> for example: https://github.com/BioContainers/multi-package-containers/pull/4377
 
 ---
 
