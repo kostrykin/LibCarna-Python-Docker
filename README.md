@@ -1,3 +1,10 @@
+> [!WARNING]  
+> **This repo is obsolete.**
+>
+> Instead, use the new EGL-supporting base image https://github.com/kostrykin/base-glibc-debian-bash-egl to build LibCarna BioContainers.
+
+---
+
 # LibCarna-Python-Docker
 
 This repository provides a Docker image called `libcarna-python` that extends the [biocontainers mulled-v2](https://quay.io/biocontainers/mulled-v2-7719c30f6f3e5179d6d50bebb8eed79eb79898da:189ae3b3e1a1f65873dcb1eae58e9809dc233c92-0) base image.
